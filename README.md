@@ -8,7 +8,7 @@
 <td width="55%" valign="top">
 
 **about me:**<br>
-embedded tech enthusiast ▸ UFPE ▸ MangueBaja
+embedded tech enthusiast ▸ 19y ▸ UFPE ▸ MangueBaja 
 
 Electronic Engineering student who enjoys building projects with hardware and software. I like learning how things work, exploring new technologies and solving real problems, currently on a Baja car.
 
