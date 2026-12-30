@@ -1,16 +1,20 @@
-## Hi there 👋
+<table>
+<tr>
+<td width="45%" align="center" valign="top">
 
-<!--
-**beatrizswann0/beatrizswann0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://i.pinimg.com/originals/5e/23/86/5e238644cc9622a8839020d612c7e53e.gif" width="100%" alt="Hello World - Conway's Game of Life">
 
-Here are some ideas to get you started:
+</td>
+<td width="55%" valign="top">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**about me:**<br>
+embedded tech enthusiast ▸ UFPE ▸ MangueBaja
+
+Electronic Engineering student who enjoys building projects with hardware and software. I like learning how things work, exploring new technologies and solving real problems, currently on a Baja car.
+
+**langs && tools:**<br>
+▸ c, python, esp-idf, stm32, arduino, git.
+
+</td>
+</tr>
+</table>
